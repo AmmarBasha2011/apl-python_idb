@@ -1,20 +1,20 @@
 {
-  "name": "python_idb",
-  "package": "python-idb",
-  "version": "1.0.0",
-  "title": "مكتبة python_idb — مكتبة idb للغة APL للغة APL",
-  "description": "مكتبة idb للغة APL. كلمات عربية للغة APL تلف حزمة idb.",
-  "entry": "python_idb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-idb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_idb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_idb"
+ "name": "python_idb",
+ "package": "python-idb",
+ "version": "1.0.0",
+ "title": "مكتبة python_idb للغة APL",
+ "description": "مكتبة idb للغة APL. كلمات عربية للغة APL تلف حزمة idb.",
+ "entry": "python_idb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-idb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_idb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_idb"
 }
